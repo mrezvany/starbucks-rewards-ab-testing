@@ -145,6 +145,7 @@ includes:
   `Project_Presentation.mp4`   Recorded walkthrough of the project
 
   `starbucks_data/`            Raw datasets used throughout the analysis
+  
   -----------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
